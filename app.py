@@ -206,7 +206,7 @@ with st.sidebar:
 st.markdown(
     """
     <div class="hero-card">
-        <div class="hero-title">💼 Prediksi Keinginan Pindah Kerja Peserta Pelatihan</div>
+        <div class="hero-title"> Prediksi Keinginan Pindah Kerja Peserta Pelatihan</div>
         <div class="hero-subtitle">
             Aplikasi berbasis <b>Machine Learning</b> menggunakan pipeline terbaik
             (<code>Random Forest</code>, <b>11 fitur utama</b>) untuk memprediksi apakah seorang peserta pelatihan
