@@ -6,7 +6,6 @@ Aplikasi web berbasis **Streamlit** dan **Machine Learning** untuk memprediksi a
 - **Algoritma terbaik:** Random Forest
 - **File model:** `best_model_pindah_kerja.joblib`
 - **Jumlah fitur input:** 11 fitur utama (faktor kepuasan & kompensasi, perilaku & profil perusahaan, serta pengalaman & data pelatihan)
-- **Penanganan missing value:** Opsi `Tidak Diketahui` dikonversi menjadi `NaN` agar ditangani oleh *imputer* di dalam pipeline
 
 ## Struktur Repositori
 ```text
