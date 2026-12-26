@@ -7,7 +7,7 @@ import streamlit as st
 # --- KONFIGURASI HALAMAN ---
 st.set_page_config(
     page_title="Prediksi Keinginan Pindah Kerja",
-    page_icon="💼",
+    page_icon="",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -183,7 +183,7 @@ model = load_model(MODEL_PATH)
 
 # --- SIDEBAR ---
 with st.sidebar:
-    st.markdown("### ℹ️ Tentang Model")
+    st.markdown("###  Tentang Model")
     st.info(
         "**Pipeline Terbaik:** Random Forest\n\n"
         "**Jumlah Fitur:** 11 Fitur Utama\n\n"
@@ -192,7 +192,7 @@ with st.sidebar:
         "- `0` → Cenderung **Bertahan**"
     )
     st.markdown("---")
-    st.markdown("### 💡 Petunjuk Singkat")
+    st.markdown("###  Petunjuk Singkat")
     st.caption(
         "1. Atur parameter peserta pada 3 bagian form.\n"
         "2. Opsi **Tidak Diketahui** otomatis diubah ke `NaN` agar ditangani oleh *imputer* pipeline.\n"
@@ -213,9 +213,9 @@ st.markdown(
             cenderung <b>ingin pindah kerja (<code>1</code>)</b> atau <b>bertahan (<code>0</code>)</b>.
         </div>
         <div class="badge-row">
-            <span class="badge">🌲 Random Forest Pipeline</span>
-            <span class="badge green">📊 11 Fitur Utama</span>
-            <span class="badge">⚡ Prediksi Real-time</span>
+            <span class="badge"> Random Forest Pipeline</span>
+            <span class="badge green"> 11 Fitur Utama</span>
+            <span class="badge"> Prediksi Real-time</span>
         </div>
     </div>
     """,
@@ -332,7 +332,7 @@ if submitted:
     prob_pindah = float(proba[1] * 100)
     prob_bertahan = float(proba[0] * 100)
 
-    st.markdown("### 📊 Hasil Prediksi")
+    st.markdown("###  Hasil Prediksi")
 
     res_col1, res_col2 = st.columns([1.35, 1])
     with res_col1:
@@ -341,7 +341,7 @@ if submitted:
                 f"""
                 <div class="result-card result-high">
                     <div class="result-label" style="color:#fca5a5;">Prediksi Kelas: 1 • Risiko Tinggi</div>
-                    <div class="result-title" style="color:#f87171;">⚠️ Cenderung Ingin Pindah Kerja</div>
+                    <div class="result-title" style="color:#f87171;"> Cenderung Ingin Pindah Kerja</div>
                     <p style="color:#e2e8f0; margin:0; font-size:0.93rem;">
                         Model memperkirakan peserta ini memiliki peluang tinggi (<b>{prob_pindah:.1f}%</b>)
                         untuk mencari pekerjaan baru setelah pelatihan.
@@ -355,7 +355,7 @@ if submitted:
                 f"""
                 <div class="result-card result-low">
                     <div class="result-label" style="color:#6ee7b7;">Prediksi Kelas: 0 • Risiko Rendah</div>
-                    <div class="result-title" style="color:#34d399;">✅ Cenderung Bertahan</div>
+                    <div class="result-title" style="color:#34d399;"> Cenderung Bertahan</div>
                     <p style="color:#e2e8f0; margin:0; font-size:0.93rem;">
                         Model memperkirakan peserta ini cenderung bertahan di perusahaan saat ini
                         dengan probabilitas bertahan <b>{prob_bertahan:.1f}%</b>.
